@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body class="bg-mist-900 text-white">
+    <header
+      class="flex justify-between items-center p-6 lg:px-8 max-w-7xl mx-auto"
+    >
+      <a class="text-2xl font-bold" href="/">iamtingu_</a>
+      <nav>
+        <ul class="flex gap-10 font-normal text-lg">
+          <li>Home</li>
+          <li>About</li>
+          <li>Projects</li>
+          <li>Contacts</li>
+        </ul>
+      </nav>
+    </header>
+    <main class="justify-between items-center">
+      <!-- Hero Section -->
+      <section
+        id="heroSection"
+        class="flex flex-row mx-auto items-center px-8 max-w-7xl"
+      >
+        <div class="basis-full flex flex-col gap-14">
+          <div class="text-6xl">
+            <h1 class="text-gray-400">Hi there. I'm Tingu.</h1>
+            <h1>Designer & Creator</h1>
+          </div>
+          <div class="flex gap-5">
+            <button
+              class="px-4 h-12 rounded-xl bg-purple-700 font-medium text-lg"
+            >
+              View Projects
+            </button>
+            <button
+              class="px-4 h-12 rounded-xl outline outline-purple-700 font-medium text-lg"
+            >
+              Hire Me
+            </button>
+          </div>
+        </div>
+        <div class="overflow-hidden basis-full mask-b-from-20% mask-b-to-80%">
+          <img class="object-cover w-full h-full" src="./src/assets/hero.png" />
+        </div>
+      </section>
+      <!-- Skills Section -->
+      <section id="skillsSection" class="w-full items-center">
+        <h6 class="text-center text-mist-500 text-sm uppercase font-semibold">
+          Tools I Use Daily
+        </h6>
+        <div
+          class="grid grid-flow-col py-5 text-3xl items-center justify-around text-mist-600"
+        >
+          <i class="fa-brands fa-html5"></i>
+          <i class="fa-brands fa-css3-alt"></i>
+          <i class="fa-brands fa-js"></i>
+          <i class="fa-brands fa-github"></i>
+          <i class="fa-brands fa-figma"></i>
+          <i class="fa-brands fa-notion"></i>
+          <i class="fa-brands fa-openai"></i>
+          <i class="fa-brands fa-bootstrap"></i>
+          <i class="fa-brands fa-node-js"></i>
+          <i class="fa-brands fa-react"></i>
+        </div>
+      </section>
+      <!-- About Me Section -->
+      <section
+        id="aboutSection"
+        class="flex flex-col mx-auto items-center px-8 max-w-7xl h-screen justify-center"
+      >
+        <div class="grid grid-cols-5 gap-12">
+          <div class="flex flex-col gap-5 col-span-3">
+            <!-- About Heading -->
+            <h6 class="uppercase text-sm font-semibold text-mist-500">About</h6>
+            <h3 class="text-5xl">Always Learning. Always Creating.</h3>
+          </div>
+          <div class="col-span-2">
+            <!-- About Paragraph -->
+            <p class="text-gray-300 text-base">
+              I'm a Frontend Developer and UI/UX Designer with over three years
+              of experience creating intuitive and responsive digital
+              experiences. My journey began with a curiosity for design and has
+              grown into a passion for building user-friendly websites and web
+              applications. Along the way, I've continuously expanded my skills
+              in Figma, HTML, CSS, JavaScript, Tailwind CSS, and modern
+              front-end practices. I enjoy turning ideas into polished
+              interfaces that balance creativity, usability, and performance,
+              while constantly learning new technologies to deliver better
+              solutions with every project.
+            </p>
+          </div>
+        </div>
+        <!-- About Cards -->
+        <div class="w-full h-1/3 py-14 grid grid-flow-row grid-cols-3 justify-between items-center">
+          <div class="flex flex-col gap-3 items-center">
+            <h2 class="text-5xl font-semibold">2+</h2>
+            <h5 class="text-sm text-mist-500 font-medium uppercase">Years experience</h5>
+          </div>
+          <div class="flex flex-col gap-3 items-center">
+            <h2 class="text-5xl font-semibold">8+</h2>
+            <h5 class="text-sm text-mist-500 font-medium uppercase">Projects delivered</h5>
+          </div>
+          <div class="flex flex-col gap-2.5 items-center">
+            <h2 class="text-5xl"><i class="fa-solid fa-infinity"></i></h2>
+            <h5 class="text-sm text-mist-500 font-medium uppercase">Cup of coffee</h5>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
